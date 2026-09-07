@@ -36,7 +36,7 @@ __protobuf__ = proto.module(
 
 
 class Corpus(proto.Message):
-    r"""A ``Corpus`` is a collection of ``Document``\ s. A project can
+    r"""A ``Corpus`` is a collection of ``Document``s. A project can
     create up to 5 corpora.
 
     Attributes:
@@ -82,8 +82,8 @@ class Corpus(proto.Message):
 
 
 class Document(proto.Message):
-    r"""A ``Document`` is a collection of ``Chunk``\ s. A ``Corpus`` can
-    have a maximum of 10,000 ``Document``\ s.
+    r"""A ``Document`` is a collection of ``Chunk``s. A ``Corpus`` can
+    have a maximum of 10,000 ``Document``s.
 
     Attributes:
         name (str):
@@ -214,8 +214,8 @@ class MetadataFilter(proto.Message):
             Required. The key of the metadata to filter
             on.
         conditions (MutableSequence[google.ai.generativelanguage_v1beta.types.Condition]):
-            Required. The ``Condition``\ s for the given key that will
-            trigger this filter. Multiple ``Condition``\ s are joined by
+            Required. The ``Condition``s for the given key that will
+            trigger this filter. Multiple ``Condition``s are joined by
             logical ORs.
     """
 
@@ -310,7 +310,7 @@ class Condition(proto.Message):
 class Chunk(proto.Message):
     r"""A ``Chunk`` is a subpart of a ``Document`` that is treated as an
     independent unit for the purposes of vector representation and
-    storage. A ``Corpus`` can have a maximum of 1 million ``Chunk``\ s.
+    storage. A ``Corpus`` can have a maximum of 1 million ``Chunk``s.
 
     Attributes:
         name (str):
